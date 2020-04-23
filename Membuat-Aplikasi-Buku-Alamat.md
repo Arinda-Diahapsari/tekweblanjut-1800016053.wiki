@@ -14,10 +14,18 @@ langkah-langkah membuat aplikasi buku alamat :
 ![image](https://user-images.githubusercontent.com/62322498/80102541-17919d00-859d-11ea-9f62-423da791fcda.png)
 
 **4. Gunakan Material Desain sebagai Framework UI, Material desain dapat diakses melalui http://material.angular.io. Lalu integrasi MD ke dalam project Angular gunakan perintah seperti gambar dibawah ini.**
+![image](https://user-images.githubusercontent.com/62322498/80103111-e9608d00-859d-11ea-96fa-3e24c2d25db4.png)
+
 # 5. Memasang komponen UI kedalam aplikasi langkah-langkahnya sebagai berikut.
-* Masukkan modul komponen Material Desain ke dalam app.module.ts setelah itu import modul material desain seperti contoh berikut ini:
-* Setelah itu masukkan komponen MD kedalam file app.component.html. Hapus semua kode yang ada di dalam file tersebut lalu ganti dengan komponen toolbar berikut ini:
-* Lalu masukkan kode CSS pada file app.component.css:
+* Masukkan modul komponen Material Desain ke dalam app.module.ts setelah itu import modul material desain seperti contoh berikut ini.
+![image](https://user-images.githubusercontent.com/62322498/80103135-f1203180-859d-11ea-8ab0-da1c1e21af22.png)
+
+* Setelah itu masukkan komponen MD kedalam file app.component.html. Hapus semua kode yang ada di dalam file tersebut lalu ganti dengan komponen toolbar berikut ini.
+![image](https://user-images.githubusercontent.com/62322498/80103169-fd0bf380-859d-11ea-85fe-9a4f6a4d79b1.png)
+
+* Lalu masukkan kode CSS pada file app.component.css.
+![image](https://user-images.githubusercontent.com/62322498/80103191-072df200-859e-11ea-831a-fddba68da0a1.png)
+
 * Tambahkan modul komponen Button, Card, list, dan Icon pada app.module.ts lalu buatlah List menu, List menu ini merupakan Material Desain untuk menampilkan daftar menu untuk tampilan popup. Menu ini akan menampilkan DETAIL, EDIT, dan DELETE.untuk referensinya dapat diakses pada https://material.angular.io/components/menu/examples. Setelah itu tambahkan menu pada list dengan menambahkan kode HTML pada file app.component.html. Caranya seperti dibawah ini:
 * Tambahkan button dan buatlah desain card pada app.component.html.
 * Bukalah file app.component.css lalu tambahkan kode seperti dibawah ini. 
