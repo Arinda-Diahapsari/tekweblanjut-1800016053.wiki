@@ -40,12 +40,24 @@ langkah-langkah membuat aplikasi buku alamat :
 ![image](https://user-images.githubusercontent.com/62322498/80116245-eec6d300-85af-11ea-9fa5-be8cd5fdda02.png)
 
 * Setelah itu buatlah Component baru dengan menggunakan perintah ng generate component tambah-alamat. maka akan secara otomatis kode baru muncul pada file app.module.ts.
+![image](https://user-images.githubusercontent.com/62322498/80116785-96dc9c00-85b0-11ea-8920-a440cc02ec19.png)
+
 * Membuat desain HTML untuk menambahkan alamat baru dan tambahkan kode pada file tambah-alamat/tambah-alamat.component.html.
+![image](https://user-images.githubusercontent.com/62322498/80116834-a4922180-85b0-11ea-90a6-f2c8781f6c2a.png)
+
 * Tambahkan kode pada app.component.ts.
+![image](https://user-images.githubusercontent.com/62322498/80116864-ab209900-85b0-11ea-82c6-b85e9c624b5e.png)
+
 * Lalu pada file app.component.html tambahkan kode seperti dibawah ini.
+![image](https://user-images.githubusercontent.com/62322498/80116904-b4116a80-85b0-11ea-90cd-9fdab908fff2.png)
+
 # 7. Membuat Dialog Detail Alamat, langkah-langkahnya seperti dibawah ini:
 * Masuk ke command prompt lalu tulis perintah ng generate component detail-alamat.
+![image](https://user-images.githubusercontent.com/62322498/80116930-bbd10f00-85b0-11ea-8880-4ac146aab51c.png)
+
 * Lalu pada file alamat.component.html masukkan kode HTML.
+![image](https://user-images.githubusercontent.com/62322498/80116958-c7243a80-85b0-11ea-991c-3f54518fce46.png)
+
 * Pada file app.module.ts tambahkan komponen DetailAlamatComponent pada EntryComponents.
 * Pada file app.component.ts tambahkan komponen DetailAlamatComponent.
 * Pada file app.component.html panggil fungsi detailAlamat().
