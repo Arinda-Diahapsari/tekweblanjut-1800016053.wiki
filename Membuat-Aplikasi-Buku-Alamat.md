@@ -94,8 +94,13 @@ langkah-langkah membuat aplikasi buku alamat :
 
 # 10. Mengatur Koneksi HTTP Angular, lakukan dengan cara berikut ini :
 * Memasang modul HTTP pada app.module.ts
+![image](https://user-images.githubusercontent.com/62322498/80123286-dc04cc00-85b8-11ea-9a89-1730ab3abb74.png)
+
 * Membuat api.service.ts dengan masukkan perintah ng g service api pada commant prompt. Lalu secara otomatis ada dua file yaitu api.service.spec.ts dan api.service.ts yang ada dalam folder project kita.
+![image](https://user-images.githubusercontent.com/62322498/80123333-f048c900-85b8-11ea-8cff-43800f14436e.png)
+
 * Update kode pada file dan membuat fungsi api.service.ts
+![image](https://user-images.githubusercontent.com/62322498/80123348-f8a10400-85b8-11ea-9a74-3b2522fec022.png)
 * Jalankan aplikasi Angular.
 # 11. Menampilkan Data Server. Namun sebelumnya harus menyediakan data pada API, caranya sebagai berikut:
 * Pertama, buatlah data dummy pada Mysql database. Lalu buka aplikasi Phpmyadmin melalui browser dengan localhost/phpmyadmin.
