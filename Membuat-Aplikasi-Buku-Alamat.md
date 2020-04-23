@@ -27,8 +27,9 @@ langkah-langkah membuat aplikasi buku alamat :
 ![image](https://user-images.githubusercontent.com/62322498/80103191-072df200-859e-11ea-831a-fddba68da0a1.png)
 
 * Tambahkan modul komponen Button, Card, list, dan Icon pada app.module.ts lalu buatlah List menu, List menu ini merupakan Material Desain untuk menampilkan daftar menu untuk tampilan popup. Menu ini akan menampilkan DETAIL, EDIT, dan DELETE.untuk referensinya dapat diakses pada https://material.angular.io/components/menu/examples. Setelah itu tambahkan menu pada list dengan menambahkan kode HTML pada file app.component.html. Caranya seperti dibawah ini:
-* Tambahkan button dan buatlah desain card pada app.component.html.
 ![image](https://user-images.githubusercontent.com/62322498/80106492-22036500-85a4-11ea-9714-5a7a2ec52e00.png)
+
+* Tambahkan button dan buatlah desain card pada app.component.html.
 
 * Bukalah file app.component.css lalu tambahkan kode seperti dibawah ini. 
 # 6. Buatlah Dialog Penambahan Alamat, caranya seperti dibawah ini:
