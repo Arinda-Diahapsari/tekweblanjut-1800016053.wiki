@@ -111,7 +111,7 @@ langkah-langkah membuat aplikasi buku alamat :
 * Buat data dengan kode sql seperti diberikut ini INSERT INTO `alamat`(`id`, `Nama`, `Hp`, `Email`, `Alamat`, `Kota`, `Provinsi`, `Kodepos`) VALUES (NULL, 'Arinda', '081389000', 'arin@gmail.com', 'Jl. jalan No. 8 belitang', 'Sumsel', 'Sumsel','23456');
 ![image](https://user-images.githubusercontent.com/62322498/80123675-6c431100-85b9-11ea-8034-449aebed30ff.png)
 
-* Setelah itu buka file application/config/database.php dan isikan buku_alamat (nama data sql yang telah dibuat sebelumnya).
+* Setelah itu buka file application/config/database.php dan isikan buku_alamat (nama data sql yang telah dibuat sebelumnya)pada database.
 ![image](https://user-images.githubusercontent.com/62322498/80124062-e5daff00-85b9-11ea-90ed-5fd96695e077.png)
 
 * Buka file application/controllers/Api.php.
@@ -130,9 +130,16 @@ langkah-langkah membuat aplikasi buku alamat :
 
 * Tambahkan kode pada file tambah-alamat.component.ts.
 ![image](https://user-images.githubusercontent.com/62322498/80124457-7dd8e880-85ba-11ea-920c-8941c89affc2.png)
+
 * Buka file tambah-alamat.component.html dan sesuaikan kode seperti dibawah ini:
+![image](https://user-images.githubusercontent.com/62322498/80124744-ea53e780-85ba-11ea-88b1-5ef3d43f0114.png)
+
 * Tambahkan modul Form pada app.module.ts
+![image](https://user-images.githubusercontent.com/62322498/80124759-f17af580-85ba-11ea-94cf-96b69a636182.png)
+
 * Buka file detail-alamat.component.ts dan masukkan kode seperti dibawah ini.
+![image](https://user-images.githubusercontent.com/62322498/80124801-fd66b780-85ba-11ea-83f5-70021eb39363.png)
+
 * Buka file detail-alamat.component.html dan masukkan kode seperti dibawah ini.
 
 **13. Distribusikan Aplikasi ke Website semua fungsi CRUD pada aplikasi Angular sudah tersedia.Lalu jalankan perintah ng build --base-href ./**
