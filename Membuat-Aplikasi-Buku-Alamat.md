@@ -55,19 +55,21 @@ langkah-langkah membuat aplikasi buku alamat :
 * Masuk ke command prompt lalu tulis perintah ng generate component detail-alamat.
 ![image](https://user-images.githubusercontent.com/62322498/80116958-c7243a80-85b0-11ea-991c-3f54518fce46.png)
 
-* Lalu pada file alamat.component.html masukkan kode HTML.
+* Lalu pada file detail-alamat.component.html masukkan kode HTML.
 ![image](https://user-images.githubusercontent.com/62322498/80118735-081d4e80-85b3-11ea-93ed-6b4e97d8bd31.png)
 
 * Pada file app.module.ts tambahkan komponen DetailAlamatComponent pada EntryComponents.
 ![image](https://user-images.githubusercontent.com/62322498/80118825-1f5c3c00-85b3-11ea-9945-e2b0a6a54458.png)
 
 * Pada file app.component.ts tambahkan komponen DetailAlamatComponent.
-![image](https://user-images.githubusercontent.com/62322498/80118896-34d16600-85b3-11ea-982a-d430db36d879.png)
+![image](https://user-images.githubusercontent.com/62322498/80119700-3e0f0280-85b4-11ea-8f5c-5c9b4a48dcd1.png)
 
 * Pada file app.component.html panggil fungsi detailAlamat().
-![image](https://user-images.githubusercontent.com/62322498/80118942-431f8200-85b3-11ea-87e7-11b32eef300d.png)
+![image](https://user-images.githubusercontent.com/62322498/80118896-34d16600-85b3-11ea-982a-d430db36d879.png)
+
 # 8. Membuat Dialog Konfirmasi Hapus Data dengan cara seperti berikut ini:
 * Membuat komponen dialog-konfirmasi dengan perintah ng generate component dialog-konfirmasi.
+
 ![image](https://user-images.githubusercontent.com/62322498/80119025-5d596000-85b3-11ea-9c9f-185110443c4e.png)
 
 * Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts:
