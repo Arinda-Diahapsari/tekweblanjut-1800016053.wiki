@@ -38,5 +38,22 @@ langkah-langkah membuat aplikasi buku alamat :
 * Memasang modul HTTP pada app.module.ts
 * Membuat api.service.ts dengan masukkan perintah ng g service api pada commant prompt. Lalu secara otomatis ada dua file yaitu api.service.spec.ts dan api.service.ts yang ada dalam folder project kita.
 * Update kode pada file dan membuat fungsi api.service.ts
-* 
+* Jalankan aplikasi Angular.
+11. Menampilkan Data Server. Namun sebelumnya harus menyediakan data pada API, caranya sebagai berikut:
+* Pertama, buatlah data dummy pada Mysql database. Lalu buka aplikasi Phpmyadmin melalui browser dengan localhost/phpmyadmin.
+* Buat data dengan kode sql seperti diberikut ini INSERT INTO `alamat`(`id`, `Nama`, `Hp`, `Email`, `Alamat`, `Kota`, `Provinsi`, `Kodepos`) VALUES (NULL, 'Arinda', '081389000', 'arin@gmail.com', 'Jl. jalan No. 8 belitang', 'Sumsel', 'Sumsel','23456');
+* Setelah itu buka file application/config/database.php dan isikan buku_alamat (nama data sql yang telah dibuat sebelumnya).
+* Buka file application/controllers/Api.php.
+12. Menambahkan, menampilkan, memperbarui dan menghapus data.
+* Buka file api.service.ts dan masukkan kode seperti dibawah ini:
+* Edit app.component.ts
+* Pada app.component.html masukkan kode seperti dibawah ini:
+* Tambahkan kode pada file tambah-alamat.component.ts.
+* Buka file tambah-alamat.component.html dan sesuaikan kode seperti dibawah ini:
+* Tambahkan modul Form pada app.module.ts
+* Buka file detail-alamat.component.ts dan masukkan kode seperti dibawah ini.
+* Buka file detail-alamat.component.html dan masukkan kode seperti dibawah ini.
+13. Distribusikan Aplikasi ke Website semua fungsi CRUD pada aplikasi Angular sudah tersedia.Lalu jalankan perintah ng build --base-href ./
+14. Maka akan menghasilkan folder dist pada proyek Angular. Setelah itu pindahkan folder buku-alamat ke xampp/htdocs.
+* Maka hasilnya akan seperti ini.
 
