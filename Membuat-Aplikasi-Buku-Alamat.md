@@ -69,10 +69,11 @@ langkah-langkah membuat aplikasi buku alamat :
 
 # 8. Membuat Dialog Konfirmasi Hapus Data dengan cara seperti berikut ini:
 * Membuat komponen dialog-konfirmasi dengan perintah ng generate component dialog-konfirmasi.
-
 ![image](https://user-images.githubusercontent.com/62322498/80119025-5d596000-85b3-11ea-9c9f-185110443c4e.png)
 
 * Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts:
+![image](https://user-images.githubusercontent.com/62322498/80120189-d73e1900-85b4-11ea-8155-4d8df38fd87f.png)
+
 * Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
 * Pada file dialog-konfirmas/dialog-konfirmasi.html tambahkan kode HTML.
 * Menambahkan fungsi konfrimasi() pada dialog konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya,hapus.
