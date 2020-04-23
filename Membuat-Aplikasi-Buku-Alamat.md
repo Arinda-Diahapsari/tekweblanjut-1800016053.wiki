@@ -57,7 +57,7 @@ langkah-langkah membuat aplikasi buku alamat :
 * Tambahkan modul Form pada app.module.ts
 * Buka file detail-alamat.component.ts dan masukkan kode seperti dibawah ini.
 * Buka file detail-alamat.component.html dan masukkan kode seperti dibawah ini.
-# 13. Distribusikan Aplikasi ke Website semua fungsi CRUD pada aplikasi Angular sudah tersedia.Lalu jalankan perintah ng build --base-href ./
-# 14. Maka akan menghasilkan folder dist pada proyek Angular. Setelah itu pindahkan folder buku-alamat ke xampp/htdocs.
+**13. Distribusikan Aplikasi ke Website semua fungsi CRUD pada aplikasi Angular sudah tersedia.Lalu jalankan perintah ng build --base-href ./**
+**14. Maka akan menghasilkan folder dist pada proyek Angular. Setelah itu pindahkan folder buku-alamat ke xampp/htdocs.**
 * Maka hasilnya akan seperti ini.
 
