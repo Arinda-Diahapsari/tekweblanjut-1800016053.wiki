@@ -141,10 +141,16 @@ langkah-langkah membuat aplikasi buku alamat :
 ![image](https://user-images.githubusercontent.com/62322498/80124801-fd66b780-85ba-11ea-83f5-70021eb39363.png)
 
 * Buka file detail-alamat.component.html dan masukkan kode seperti dibawah ini.
+![image](https://user-images.githubusercontent.com/62322498/80125167-84b42b00-85bb-11ea-8d5c-b8a49ee3c4ef.png)
 
 **13. Distribusikan Aplikasi ke Website semua fungsi CRUD pada aplikasi Angular sudah tersedia.Lalu jalankan perintah ng build --base-href ./**
+![image](https://user-images.githubusercontent.com/62322498/80125196-8a117580-85bb-11ea-8aa5-a6236154a3a3.png)
 
 **14. Maka akan menghasilkan folder dist pada proyek Angular. Setelah itu pindahkan folder buku-alamat ke xampp/htdocs.**
+![image](https://user-images.githubusercontent.com/62322498/80125215-8f6ec000-85bb-11ea-9e6d-2b68caf87f5b.png)
 
 * Maka hasilnya akan seperti ini.
+![image](https://user-images.githubusercontent.com/62322498/80125241-985f9180-85bb-11ea-8454-96e395843585.png)
+
+* Setelah itu push ke github
 
