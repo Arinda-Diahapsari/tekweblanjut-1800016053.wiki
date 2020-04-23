@@ -87,7 +87,11 @@ langkah-langkah membuat aplikasi buku alamat :
 # 9. Membuat API menggunakan Codeigniter, caranya seperti dibawah ini:
 * Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3 .
 * Ekstraks file dan pindahkan ke folder htdocs pada XAMPP. lalu ubah nama folder menjadi rest-api.
+![image](https://user-images.githubusercontent.com/62322498/80122868-5254fe80-85b8-11ea-8e9b-3ee5b01e1a65.png)
+
 * Isi filenya seperti dibawah ini.
+![image](https://user-images.githubusercontent.com/62322498/80123003-829c9d00-85b8-11ea-85b3-98b8d2daebf0.png)
+
 # 10. Mengatur Koneksi HTTP Angular, lakukan dengan cara berikut ini :
 * Memasang modul HTTP pada app.module.ts
 * Membuat api.service.ts dengan masukkan perintah ng g service api pada commant prompt. Lalu secara otomatis ada dua file yaitu api.service.spec.ts dan api.service.ts yang ada dalam folder project kita.
