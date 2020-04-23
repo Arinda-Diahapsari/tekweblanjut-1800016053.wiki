@@ -79,7 +79,11 @@ langkah-langkah membuat aplikasi buku alamat :
 ![image](https://user-images.githubusercontent.com/62322498/80120775-b0ccad80-85b5-11ea-9f1f-b50f6325f773.png)
 
 * Pada file dialog-konfirmas/dialog-konfirmasi.html tambahkan kode HTML.
+![image](https://user-images.githubusercontent.com/62322498/80122343-9d224680-85b7-11ea-9559-04402dc3ff62.png)
+
 * Menambahkan fungsi konfrimasi() pada dialog konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya,hapus.
+![image](https://user-images.githubusercontent.com/62322498/80122382-aca18f80-85b7-11ea-9c72-238ae9fade9a.png)
+
 # 9. Membuat API menggunakan Codeigniter, caranya seperti dibawah ini:
 * Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3 .
 * Ekstraks file dan pindahkan ke folder htdocs pada XAMPP. lalu ubah nama folder menjadi rest-api.
