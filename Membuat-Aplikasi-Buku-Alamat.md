@@ -5,8 +5,13 @@ langkah-langkah membuat aplikasi buku alamat :
 **1. Install NodeJs dan Angular terlebih dahulu.**
 
 **2. Setelah itu bukalah command propt lalu buatlah project baru dengan perintah ng new buku-alamat. Maka akan muncul output would you like to add angular routing(y/N) kemudian pilihlah Y. maka hasilnya akan seperti gambar dibawah ini.**
+![image](https://user-images.githubusercontent.com/62322498/80102374-d600f200-859c-11ea-9be2-81407c705ddf.png)
+
 
 **3. Kita masuk ke project yang sudah kita buat dengan perintah cd buku-alamat, setelah berhasil masuk ke project kita masukkan perintah ng serve. jika sudah berhasil maka akan muncul alamat localhost:4200. localhost:4200 ini menunjukkan bahwa sistem angular membuat server portable yang diakses pada alamat domain localhost dengan port 4200.**
+![image](https://user-images.githubusercontent.com/62322498/80102492-fcbf2880-859c-11ea-9c8b-148abc0e6306.png)
+
+![image](https://user-images.githubusercontent.com/62322498/80102541-17919d00-859d-11ea-9f62-423da791fcda.png)
 
 **4. Gunakan Material Desain sebagai Framework UI, Material desain dapat diakses melalui http://material.angular.io. Lalu integrasi MD ke dalam project Angular gunakan perintah seperti gambar dibawah ini.**
 # 5. Memasang komponen UI kedalam aplikasi langkah-langkahnya sebagai berikut.
