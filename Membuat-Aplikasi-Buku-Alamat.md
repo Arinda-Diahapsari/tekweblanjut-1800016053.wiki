@@ -76,6 +76,8 @@ langkah-langkah membuat aplikasi buku alamat :
 ![image](https://user-images.githubusercontent.com/62322498/80120189-d73e1900-85b4-11ea-8155-4d8df38fd87f.png)
 
 * Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
+![image](https://user-images.githubusercontent.com/62322498/80120775-b0ccad80-85b5-11ea-9f1f-b50f6325f773.png)
+
 * Pada file dialog-konfirmas/dialog-konfirmasi.html tambahkan kode HTML.
 * Menambahkan fungsi konfrimasi() pada dialog konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya,hapus.
 # 9. Membuat API menggunakan Codeigniter, caranya seperti dibawah ini:
