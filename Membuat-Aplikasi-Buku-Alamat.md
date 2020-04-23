@@ -112,9 +112,15 @@ langkah-langkah membuat aplikasi buku alamat :
 ![image](https://user-images.githubusercontent.com/62322498/80123675-6c431100-85b9-11ea-8034-449aebed30ff.png)
 
 * Setelah itu buka file application/config/database.php dan isikan buku_alamat (nama data sql yang telah dibuat sebelumnya).
+![image](https://user-images.githubusercontent.com/62322498/80124062-e5daff00-85b9-11ea-90ed-5fd96695e077.png)
+
 * Buka file application/controllers/Api.php.
+![image](https://user-images.githubusercontent.com/62322498/80124095-ef646700-85b9-11ea-99f5-9452741f91ae.png)
+
 # 12. Menambahkan, menampilkan, memperbarui dan menghapus data.
 * Buka file api.service.ts dan masukkan kode seperti dibawah ini:
+![image](https://user-images.githubusercontent.com/62322498/80124116-f68b7500-85b9-11ea-9cd9-3b559c59af0d.png)
+
 * Edit app.component.ts
 * Pada app.component.html masukkan kode seperti dibawah ini:
 * Tambahkan kode pada file tambah-alamat.component.ts.
