@@ -122,8 +122,14 @@ langkah-langkah membuat aplikasi buku alamat :
 ![image](https://user-images.githubusercontent.com/62322498/80124116-f68b7500-85b9-11ea-9cd9-3b559c59af0d.png)
 
 * Edit app.component.ts
+
+![image](https://user-images.githubusercontent.com/62322498/80124403-6bf74580-85ba-11ea-9f64-0263d77805d0.png)
+
 * Pada app.component.html masukkan kode seperti dibawah ini:
+![image](https://user-images.githubusercontent.com/62322498/80124430-76b1da80-85ba-11ea-9e04-9f9b68b0b097.png)
+
 * Tambahkan kode pada file tambah-alamat.component.ts.
+![image](https://user-images.githubusercontent.com/62322498/80124457-7dd8e880-85ba-11ea-920c-8941c89affc2.png)
 * Buka file tambah-alamat.component.html dan sesuaikan kode seperti dibawah ini:
 * Tambahkan modul Form pada app.module.ts
 * Buka file detail-alamat.component.ts dan masukkan kode seperti dibawah ini.
