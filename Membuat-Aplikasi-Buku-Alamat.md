@@ -2,49 +2,49 @@ Kita akan membuat aplikasi buku alamat dengan memenuhi syarat fungsional dasar C
 
 langkah-langkah membuat aplikasi buku alamat :
 # 1. Install NodeJs dan Angular terlebih dahulu.
-## 2. Setelah itu bukalah command propt lalu buatlah project baru dengan perintah ng new buku-alamat. Maka akan muncul output would you like to add angular routing(y/N) kemudian pilihlah Y. maka hasilnya akan seperti gambar dibawah ini.
-3. Kita masuk ke project yang sudah kita buat dengan perintah cd buku-alamat, setelah berhasil masuk ke project kita masukkan perintah ng serve. jika sudah berhasil maka akan muncul alamat localhost:4200. localhost:4200 ini menunjukkan bahwa sistem angular membuat server portable yang diakses pada alamat domain localhost dengan port 4200.
-4. Gunakan Material Desain sebagai Framework UI, Material desain dapat diakses melalui http://material.angular.io. Lalu integrasi MD ke dalam project Angular gunakan perintah seperti gambar dibawah ini.
-5. Memasang komponen UI kedalam aplikasi langkah-langkahnya sebagai berikut.
+# 2. Setelah itu bukalah command propt lalu buatlah project baru dengan perintah ng new buku-alamat. Maka akan muncul output would you like to add angular routing(y/N) kemudian pilihlah Y. maka hasilnya akan seperti gambar dibawah ini.
+# 3. Kita masuk ke project yang sudah kita buat dengan perintah cd buku-alamat, setelah berhasil masuk ke project kita masukkan perintah ng serve. jika sudah berhasil maka akan muncul alamat localhost:4200. localhost:4200 ini menunjukkan bahwa sistem angular membuat server portable yang diakses pada alamat domain localhost dengan port 4200.
+# 4. Gunakan Material Desain sebagai Framework UI, Material desain dapat diakses melalui http://material.angular.io. Lalu integrasi MD ke dalam project Angular gunakan perintah seperti gambar dibawah ini.
+# 5. Memasang komponen UI kedalam aplikasi langkah-langkahnya sebagai berikut.
 * Masukkan modul komponen Material Desain ke dalam app.module.ts setelah itu import modul material desain seperti contoh berikut ini:
 * Setelah itu masukkan komponen MD kedalam file app.component.html. Hapus semua kode yang ada di dalam file tersebut lalu ganti dengan komponen toolbar berikut ini:
 * Lalu masukkan kode CSS pada file app.component.css:
 * Tambahkan modul komponen Button, Card, list, dan Icon pada app.module.ts lalu buatlah List menu, List menu ini merupakan Material Desain untuk menampilkan daftar menu untuk tampilan popup. Menu ini akan menampilkan DETAIL, EDIT, dan DELETE.untuk referensinya dapat diakses pada https://material.angular.io/components/menu/examples. Setelah itu tambahkan menu pada list dengan menambahkan kode HTML pada file app.component.html. Caranya seperti dibawah ini:
 * Tambahkan button dan buatlah desain card pada app.component.html.
 * Bukalah file app.component.css lalu tambahkan kode seperti dibawah ini. 
-6. Buatlah Dialog Penambahan Alamat, caranya seperti dibawah ini:
+# 6. Buatlah Dialog Penambahan Alamat, caranya seperti dibawah ini:
 * Tambahkan modul MatDialog, MatFormField, dan MatInput pada file app.module.ts.
 * Setelah itu buatlah Component baru dengan menggunakan perintah ng generate component tambah-alamat. maka akan secara otomatis kode baru muncul pada file app.module.ts.
 * Membuat desain HTML untuk menambahkan alamat baru dan tambahkan kode pada file tambah-alamat/tambah-alamat.component.html.
 * Tambahkan kode pada app.component.ts.
 * Lalu pada file app.component.html tambahkan kode seperti dibawah ini.
-7. Membuat Dialog Detail Alamat, langkah-langkahnya seperti dibawah ini:
+# 7. Membuat Dialog Detail Alamat, langkah-langkahnya seperti dibawah ini:
 * Masuk ke command prompt lalu tulis perintah ng generate component detail-alamat.
 * Lalu pada file alamat.component.html masukkan kode HTML.
 * Pada file app.module.ts tambahkan komponen DetailAlamatComponent pada EntryComponents.
 * Pada file app.component.ts tambahkan komponen DetailAlamatComponent.
 * Pada file app.component.html panggil fungsi detailAlamat().
-8. Membuat Dialog Konfirmasi Hapus Data dengan cara seperti berikut ini:
+# 8. Membuat Dialog Konfirmasi Hapus Data dengan cara seperti berikut ini:
 * Membuat komponen dialog-konfirmasi dengan perintah ng generate component dialog-konfirmasi.
 * Menambahkan DialogKonfirmasiComponent pada atribut entryComponents pada file app.module.ts:
 * Import komponen DialogKonfirmasiComponent pada app.component.ts dan tambahkan fungsi untuk menampilkan dialog.
 * Pada file dialog-konfirmas/dialog-konfirmasi.html tambahkan kode HTML.
 * Menambahkan fungsi konfrimasi() pada dialog konfirmasi/dialog-konfirmasi.ts untuk memberikan nilai true saat pengguna menekan tombol Ya,hapus.
-9. Membuat API menggunakan Codeigniter, caranya seperti dibawah ini:
+# 9. Membuat API menggunakan Codeigniter, caranya seperti dibawah ini:
 * Unduh file dari repositori github https://github.com/faridsurya/restapi_codeigniter3 .
 * Ekstraks file dan pindahkan ke folder htdocs pada XAMPP. lalu ubah nama folder menjadi rest-api.
 * Isi filenya seperti dibawah ini.
-10. Mengatur Koneksi HTTP Angular, lakukan dengan cara berikut ini :
+# 10. Mengatur Koneksi HTTP Angular, lakukan dengan cara berikut ini :
 * Memasang modul HTTP pada app.module.ts
 * Membuat api.service.ts dengan masukkan perintah ng g service api pada commant prompt. Lalu secara otomatis ada dua file yaitu api.service.spec.ts dan api.service.ts yang ada dalam folder project kita.
 * Update kode pada file dan membuat fungsi api.service.ts
 * Jalankan aplikasi Angular.
-11. Menampilkan Data Server. Namun sebelumnya harus menyediakan data pada API, caranya sebagai berikut:
+# 11. Menampilkan Data Server. Namun sebelumnya harus menyediakan data pada API, caranya sebagai berikut:
 * Pertama, buatlah data dummy pada Mysql database. Lalu buka aplikasi Phpmyadmin melalui browser dengan localhost/phpmyadmin.
 * Buat data dengan kode sql seperti diberikut ini INSERT INTO `alamat`(`id`, `Nama`, `Hp`, `Email`, `Alamat`, `Kota`, `Provinsi`, `Kodepos`) VALUES (NULL, 'Arinda', '081389000', 'arin@gmail.com', 'Jl. jalan No. 8 belitang', 'Sumsel', 'Sumsel','23456');
 * Setelah itu buka file application/config/database.php dan isikan buku_alamat (nama data sql yang telah dibuat sebelumnya).
 * Buka file application/controllers/Api.php.
-12. Menambahkan, menampilkan, memperbarui dan menghapus data.
+# 12. Menambahkan, menampilkan, memperbarui dan menghapus data.
 * Buka file api.service.ts dan masukkan kode seperti dibawah ini:
 * Edit app.component.ts
 * Pada app.component.html masukkan kode seperti dibawah ini:
@@ -53,7 +53,7 @@ langkah-langkah membuat aplikasi buku alamat :
 * Tambahkan modul Form pada app.module.ts
 * Buka file detail-alamat.component.ts dan masukkan kode seperti dibawah ini.
 * Buka file detail-alamat.component.html dan masukkan kode seperti dibawah ini.
-13. Distribusikan Aplikasi ke Website semua fungsi CRUD pada aplikasi Angular sudah tersedia.Lalu jalankan perintah ng build --base-href ./
-14. Maka akan menghasilkan folder dist pada proyek Angular. Setelah itu pindahkan folder buku-alamat ke xampp/htdocs.
+# 13. Distribusikan Aplikasi ke Website semua fungsi CRUD pada aplikasi Angular sudah tersedia.Lalu jalankan perintah ng build --base-href ./
+# 14. Maka akan menghasilkan folder dist pada proyek Angular. Setelah itu pindahkan folder buku-alamat ke xampp/htdocs.
 * Maka hasilnya akan seperti ini.
 
