@@ -46,7 +46,7 @@ langkah-langkah membuat aplikasi buku alamat :
 ![image](https://user-images.githubusercontent.com/62322498/80116864-ab209900-85b0-11ea-82c6-b85e9c624b5e.png)
 
 * Tambahkan kode pada app.component.ts.
-![image](https://user-images.githubusercontent.com/62322498/80116834-a4922180-85b0-11ea-90a6-f2c8781f6c2a.png)
+![image](https://user-images.githubusercontent.com/62322498/80117924-f7200d80-85b1-11ea-8e27-b163d120398d.png)
 
 * Lalu pada file app.component.html tambahkan kode seperti dibawah ini.
 ![image](https://user-images.githubusercontent.com/62322498/80116904-b4116a80-85b0-11ea-90cd-9fdab908fff2.png)
