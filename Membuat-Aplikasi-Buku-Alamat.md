@@ -102,9 +102,15 @@ langkah-langkah membuat aplikasi buku alamat :
 * Update kode pada file dan membuat fungsi api.service.ts
 ![image](https://user-images.githubusercontent.com/62322498/80123348-f8a10400-85b8-11ea-9a74-3b2522fec022.png)
 * Jalankan aplikasi Angular.
+![image](https://user-images.githubusercontent.com/62322498/80123625-57667d80-85b9-11ea-9c0c-cea9745110d8.png)
+
 # 11. Menampilkan Data Server. Namun sebelumnya harus menyediakan data pada API, caranya sebagai berikut:
 * Pertama, buatlah data dummy pada Mysql database. Lalu buka aplikasi Phpmyadmin melalui browser dengan localhost/phpmyadmin.
+![image](https://user-images.githubusercontent.com/62322498/80123653-63ead600-85b9-11ea-98e5-b29360c14aad.png)
+
 * Buat data dengan kode sql seperti diberikut ini INSERT INTO `alamat`(`id`, `Nama`, `Hp`, `Email`, `Alamat`, `Kota`, `Provinsi`, `Kodepos`) VALUES (NULL, 'Arinda', '081389000', 'arin@gmail.com', 'Jl. jalan No. 8 belitang', 'Sumsel', 'Sumsel','23456');
+![image](https://user-images.githubusercontent.com/62322498/80123675-6c431100-85b9-11ea-8034-449aebed30ff.png)
+
 * Setelah itu buka file application/config/database.php dan isikan buku_alamat (nama data sql yang telah dibuat sebelumnya).
 * Buka file application/controllers/Api.php.
 # 12. Menambahkan, menampilkan, memperbarui dan menghapus data.
