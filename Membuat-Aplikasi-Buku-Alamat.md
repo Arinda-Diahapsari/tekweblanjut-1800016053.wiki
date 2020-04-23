@@ -30,10 +30,15 @@ langkah-langkah membuat aplikasi buku alamat :
 ![image](https://user-images.githubusercontent.com/62322498/80106492-22036500-85a4-11ea-9714-5a7a2ec52e00.png)
 
 * Tambahkan button dan buatlah desain card pada app.component.html.
+![image](https://user-images.githubusercontent.com/62322498/80116154-cfc84100-85af-11ea-9a3e-0cc46def04e8.png)
 
-* Bukalah file app.component.css lalu tambahkan kode seperti dibawah ini. 
+* Bukalah file app.component.css lalu tambahkan kode seperti dibawah ini.
+![image](https://user-images.githubusercontent.com/62322498/80116215-e4a4d480-85af-11ea-8e35-1f78ea59dd8e.png)
+
 # 6. Buatlah Dialog Penambahan Alamat, caranya seperti dibawah ini:
 * Tambahkan modul MatDialog, MatFormField, dan MatInput pada file app.module.ts.
+![image](https://user-images.githubusercontent.com/62322498/80116245-eec6d300-85af-11ea-9fa5-be8cd5fdda02.png)
+
 * Setelah itu buatlah Component baru dengan menggunakan perintah ng generate component tambah-alamat. maka akan secara otomatis kode baru muncul pada file app.module.ts.
 * Membuat desain HTML untuk menambahkan alamat baru dan tambahkan kode pada file tambah-alamat/tambah-alamat.component.html.
 * Tambahkan kode pada app.component.ts.
